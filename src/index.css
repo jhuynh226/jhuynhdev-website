@@ -1,11 +1,20 @@
+@font-face {
+  font-family: "JetBrains Mono Nerd Font";
+  src: url("./assets/fonts/JetBrainsMonoNerdFont-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "JetBrains Mono", monospace;
 }
 
-html, body {
-  background: black;
-  color: white;
-  font-family: "JetBrains Mono", monospace;
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
 }

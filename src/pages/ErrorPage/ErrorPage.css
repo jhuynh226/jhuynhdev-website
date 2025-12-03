@@ -1,0 +1,25 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: black;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.error-page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 36px;
+}
+
+.princess-text {
+  margin-top: 20px;
+  font-size: 18px;
+  color: rgb(96, 96, 96);
+}
