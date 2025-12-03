@@ -1,13 +1,23 @@
 import { HomeIcon } from "../../components/HomeIcon/HomeIcon.tsx";
+import { useEffect } from "react";
 import { updateEntries } from "../../config/updates";
 import { UpdateEntry } from "./components/UpdateEntry.tsx";
 import "./UpdatesPage.css";
 
 export function UpdatesPage() {
+  useEffect(() => {
+    document.body.classList.add('updates-page');
+    return () => {
+      document.documentElement.classList.add('updates-page');
+      document.body.classList.remove('updates-page');
+    };
+  }, []);
+
   return (
     <div className="update-entries-container">
-      <HomeIcon />
+      <title>Update History</title>
 
+      <HomeIcon />
       {updateEntries.map((updateEntry) => {
         return (
           <UpdateEntry

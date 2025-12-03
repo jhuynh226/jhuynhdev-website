@@ -9,10 +9,12 @@ export function HomePage() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      const pressedKey = e.key.toLowerCase();
+    const handleKeyDown = (event: KeyboardEvent) => {
+      const pressedKey = event.key.toLowerCase();
 
-      const match = menuItems.find(item => item.hotkey.toLowerCase() === pressedKey);
+      const match = menuItems.find(
+        item => item.hotkey.toLowerCase() === pressedKey);
+
       if (match) {
         navigate(match.route);
       }

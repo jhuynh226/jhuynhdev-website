@@ -23,7 +23,7 @@ export const menuItems: MenuItem[] = [
     },
     {
       id: "/contact",
-      label: "Contact Links",
+      label: "Contact",
       hotkey: "c",
       icon: "󰛋",
       route: "/contact"
@@ -44,7 +44,7 @@ export const menuItems: MenuItem[] = [
     },
     {
       id: "/updates",
-      label: "Update Log",
+      label: "Update History",
       hotkey: "u",
       icon: "",
       route: "/updates"

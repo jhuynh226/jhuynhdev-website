@@ -8,6 +8,18 @@ export type UpdateEntry = {
 
 export const updateEntries: UpdateEntry[] = [
   {
+    id: "0.0.3",
+    author: "jhuynh",
+    version: "0.0.3",
+    timestamp: "Dec 3, 2025",
+    description: [
+      "Didn't do resume page :(",
+      "Contact Page initial release!!",
+      "Fixed bug with Update History being unscrollable",
+      "Next Update: Resume Page probably"
+    ]
+  },
+  {
     id: "0.0.2",
     author: "jhuynh",
     version: "0.0.2",
@@ -16,7 +28,7 @@ export const updateEntries: UpdateEntry[] = [
       "Second update!!! (woohoo)",
       "Home icon for quick navigation back",
       "Implementation for Quit kinda? Can't close windows directly in TS/JS due to security reasons :/",
-      "Next Update: Resume section probably"
+      "Next Update: Resume Page probably"
     ]
   },
   {

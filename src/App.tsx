@@ -1,6 +1,7 @@
 import { Routes, Route } from 'react-router'
 import { HomePage } from './pages/HomePage/HomePage.tsx'
 import { UpdatesPage } from './pages/UpdatesPage/UpdatesPage.tsx'
+import { ContactPage } from './pages/ContactPage/ContactPage.tsx'
 import { ErrorPage } from './pages/ErrorPage/ErrorPage.tsx'
 import './App.css'
 
@@ -16,6 +17,11 @@ function App() {
       <Route 
         path="updates"
         element={<UpdatesPage />}
+      />
+
+      <Route
+        path="contact"
+        element={<ContactPage />}
       />
 
       <Route
