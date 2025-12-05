@@ -21,15 +21,8 @@ html, body {
   overflow: hidden;
 }
 
-.ascii-art {
-  font-family: monospace;
-  color: white;
-  line-height: 1.2;
-  white-space: pre;
-}
-
 .john-banner {
-  margin: 30px 0;
+  margin: 40px;
 }
 
 .built-by-text {

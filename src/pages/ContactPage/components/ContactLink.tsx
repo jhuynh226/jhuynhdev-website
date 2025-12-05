@@ -2,16 +2,20 @@ import { NavLink } from "react-router";
 import "./ContactLink.css";
 
 interface ContactProps {
-  key: string;
   icon: string;
   label: string;
   link: string;
   hotkey: string;
+  external: boolean;
 }
 
-export function ContactLink({ icon, label, link, hotkey }: ContactProps) {
+export function ContactLink({ icon, label, link, hotkey, external }: ContactProps) {
   return (
-    <NavLink to={link} className="contact-link-container">
+    <NavLink
+      to={link}
+      target= {external ? "_blank" : ""}
+      className="contact-link-container"
+    >
       <div className="contact-item">
         <div className="contact-icon">
           <span className="icon">{icon}</span>

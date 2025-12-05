@@ -10,8 +10,8 @@ interface UpdateEntryProps {
 export function UpdateEntry({ author, version, timestamp, description }: UpdateEntryProps) {
   return (
     <div className="update-entry-container">
-      <div className="version-text">
-        Version: {version} - {timestamp}
+      <div className="version-container">
+        Version: {version}
       </div>
 
       <ul className="description-container">
@@ -26,6 +26,7 @@ export function UpdateEntry({ author, version, timestamp, description }: UpdateE
       </ul>
 
       <div className="author-container">
+        <div className="date">{timestamp}</div>
         <span className="author-text">Author: {author}</span>
       </div>
     </div>

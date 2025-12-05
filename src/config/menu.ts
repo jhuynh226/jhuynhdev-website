@@ -30,7 +30,7 @@ export const menuItems: MenuItem[] = [
     },
     {
       id: "/aim",
-      label: "Aim Training",
+      label: "Aim",
       hotkey: "a",
       icon: "",
       route: "/aim"

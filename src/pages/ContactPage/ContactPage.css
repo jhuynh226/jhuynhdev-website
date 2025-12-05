@@ -1,4 +1,5 @@
-html, body {
+html,
+body {
   height: 100%;
   margin: 0;
   padding: 0;
@@ -19,9 +20,21 @@ html, body {
   bottom: 25px;
   right: 25px;
   z-index: 1000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+}
+
+.gif-container-bottom-right {
+  bottom: 25px;
+  right: 25px;
+}
+
+.gif-container-top-right {
+  top: 25px;
+  right: 25px;
+}
+
+.gif-container-bottom-left {
+  bottom: 25px;
+  left: 25px;
 }
 
 .gif {

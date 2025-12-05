@@ -30,6 +30,8 @@ export function ContactPage() {
 
   return (
     <div className="contact-page-container">
+      <title>Contact Information</title>
+
       <HomeIcon />
 
       {contactInfo.map((contact) => {
@@ -40,14 +42,23 @@ export function ContactPage() {
             label={contact.label}
             link={contact.link}
             hotkey={contact.hotkey}
+            external={contact.external}
           />
         )
       })}
 
-      <div className="gif-container">
+      <div className="gif-container gif-container-bottom-right">
         <img 
-          src="/bongo-board.gif"  
-          alt="bottom right gif"
+          src="mob-psycho-jojo-face.webp"  
+          alt=""
+          className="gif"
+        />
+      </div>
+
+      <div className="gif-container gif-container-bottom-left">
+        <img 
+          src="cat-poke.webp"  
+          alt=""
           className="gif"
         />
       </div>

@@ -3,6 +3,7 @@ import { HomePage } from './pages/HomePage/HomePage.tsx'
 import { UpdatesPage } from './pages/UpdatesPage/UpdatesPage.tsx'
 import { ContactPage } from './pages/ContactPage/ContactPage.tsx'
 import { ErrorPage } from './pages/ErrorPage/ErrorPage.tsx'
+import { AimPage } from './pages/AimPage/AimPage.tsx'
 import './App.css'
 
 function App() {
@@ -22,6 +23,11 @@ function App() {
       <Route
         path="contact"
         element={<ContactPage />}
+      />
+
+      <Route
+        path="aim"
+        element={<AimPage />}
       />
 
       <Route

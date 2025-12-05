@@ -1,12 +1,22 @@
 .update-entry-container {
-  margin: 40px 0px;
-  border-bottom: 1px solid rgb(180, 180, 180);
+  margin: 20px 0 0 0;
+  border-bottom: 1px solid rgb(100, 100, 100);
 }
 
-.version-text {
+.version-container {
   font-weight: bold;
-  font-size: 32px;
-  margin-bottom: 10px; 
+  font-size: 24px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  letter-spacing: 2px;
+}
+
+.date {
+  font-weight: 300;
+  display: flex;
+  align-items: center;
+  color: rgb(200, 200, 200);
 }
 
 .description-container {
@@ -22,13 +32,12 @@
 }
 
 .author-container {
-  display: flex;
-  width: 100%;
-  justify-content: end;
-  margin-bottom: 20px;
-}
-
-.author-text {
   font-size: 12px;
   color: rgb(200, 200, 200);
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: end;
+  margin-top: 25px;
+  margin-bottom: 8px;
 }

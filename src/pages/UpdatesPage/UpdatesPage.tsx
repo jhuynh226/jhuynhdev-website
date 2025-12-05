@@ -7,9 +7,10 @@ import "./UpdatesPage.css";
 export function UpdatesPage() {
   useEffect(() => {
     document.body.classList.add('updates-page');
+    document.documentElement.classList.add('updates-page');
     return () => {
-      document.documentElement.classList.add('updates-page');
       document.body.classList.remove('updates-page');
+      document.documentElement.classList.remove('updates-page');
     };
   }, []);
 
@@ -29,6 +30,8 @@ export function UpdatesPage() {
           />
         );
       })}
+
+      <div className="bottom-spacer"></div>
     </div>
   );
 }

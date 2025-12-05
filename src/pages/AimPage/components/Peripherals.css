@@ -1,0 +1,19 @@
+.peripheral-container {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  margin: 6px 0 0 0;
+}
+
+.peripheral-label {
+  font-size: 13px;
+  color: rgb(200, 200, 200);
+  letter-spacing: 1.5px;
+}
+
+.name {
+  font-size: 13px;
+  color: rgb(170, 170, 170);
+}

@@ -28,3 +28,7 @@ body {
   padding-top: 10px;
   margin: 0 auto;
 }
+
+.bottom-spacer {
+  height: 40px;
+}
