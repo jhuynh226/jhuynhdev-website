@@ -1,6 +1,24 @@
-export const rank = "Voltaic S5 GrandMaster"
+type Score = {
+  id: string;
+  scenario: string;
+  rank: string;
+}
 
-export const scores = [
+type Peripheral = {
+  id: string;
+  label: string;
+  name: string;
+}
+
+type PcSpec = {
+  id: string;
+  spec: string;
+  value: string;
+}
+
+export const rank: string = "Voltaic S5 GrandMaster"
+
+export const scores: Score[] = [
   {
     id: "vt-dotts-novice-s5",
     scenario: "VT DotTS Novice S5",
@@ -53,7 +71,7 @@ export const scores = [
   }
 ]
 
-export const peripherals = [
+export const peripherals: Peripheral[] = [
   {
     id: "mouse",
     label: "Mouse",
@@ -76,7 +94,7 @@ export const peripherals = [
   }
 ]
 
-export const pcSpecs = [
+export const pcSpecs: PcSpec[] = [
   {
     id: "mobo",
     spec: "Motherboard",
@@ -100,7 +118,7 @@ export const pcSpecs = [
   {
     id: "psu",
     spec: "PSU",
-    value: "Corsair SF750 Power Supply"
+    value: "Corsair SF750"
   },
   {
     id: "storage",

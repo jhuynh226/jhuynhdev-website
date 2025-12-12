@@ -1,28 +1,25 @@
-import { HomeIcon } from "../../components/HomeIcon/HomeIcon.tsx";
-import { useEffect } from "react";
 import { updateEntries } from "../../config/updates";
+import { useHotkeyHome } from "../../hooks/useHotkeyHome.ts";
+import { useBlock } from "../../hooks/useBlock.ts";
 import { UpdateEntry } from "./components/UpdateEntry.tsx";
+import { GridFabMenu } from "../../components/GridFabMenu.tsx";
 import "./UpdatesPage.css";
 
 export function UpdatesPage() {
-  useEffect(() => {
-    document.body.classList.add('updates-page');
-    document.documentElement.classList.add('updates-page');
-    return () => {
-      document.body.classList.remove('updates-page');
-      document.documentElement.classList.remove('updates-page');
-    };
-  }, []);
+  useHotkeyHome();
+  useBlock();
 
   return (
     <div className="update-entries-container">
       <title>Update History</title>
 
-      <HomeIcon />
-      {updateEntries.map((updateEntry) => {
+      <GridFabMenu />
+
+      {updateEntries.map((updateEntry, index) => {
         return (
           <UpdateEntry
             key={updateEntry.id}
+            index={index}
             author={updateEntry.author}
             version={updateEntry.version}
             timestamp={updateEntry.timestamp}
@@ -30,8 +27,6 @@ export function UpdatesPage() {
           />
         );
       })}
-
-      <div className="bottom-spacer"></div>
     </div>
   );
 }

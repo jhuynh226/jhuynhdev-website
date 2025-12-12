@@ -1,19 +1,19 @@
-.spec-container {
+.aim-spec-container {
   display: flex;
   width: 100%;
   align-items: center;
   justify-content: space-between;
   font-size: 12px;
-  margin: 6px 0 0 0;
+  margin: 8px 0 0 0;
 }
 
-.spec {
-  font-size: 13px;
+.aim-spec {
+  font-size: 14px;
   color: rgb(200, 200, 200);
   letter-spacing: 1.5px;
 }
 
-.value {
-  font-size: 13px;
+.aim-value {
+  font-size: 14px;
   color: rgb(170, 170, 170);
 }

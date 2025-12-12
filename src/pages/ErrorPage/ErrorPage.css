@@ -1,25 +1,19 @@
-html, body {
-  height: 100%;
-  margin: 0;
-  padding: 0;
-  background: black;
-  color: white;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-
 .error-page-container {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   font-size: 36px;
+  margin: auto;
+  min-height: 100vh;
 }
 
-.princess-text {
-  margin-top: 20px;
+.error-not-found-text {
+  margin-top: 4px;
+}
+
+.error-princess-text {
+  margin-top: 24px;
   font-size: 18px;
   color: rgb(96, 96, 96);
 }

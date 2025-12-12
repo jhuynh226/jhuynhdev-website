@@ -1,0 +1,11 @@
+.resume-page-container {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  min-height: 100vh;
+  width: 100vw;
+  font-family: inherit;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

@@ -1,12 +1,15 @@
-import "./ContactPage.css"
 import { useEffect } from "react"
 import { useNavigate } from "react-router"
+import { useHotkeyHome } from "../../hooks/useHotkeyHome"
+import { motion } from "framer-motion"
+import { GridFabMenu } from "../../components/GridFabMenu"
 import { ContactLink } from "./components/ContactLink"
-import { HomeIcon } from "../../components/HomeIcon/HomeIcon"
 import { contactInfo } from "../../config/contact"
+import "./ContactPage.css"
 
 export function ContactPage() {
   const navigate = useNavigate();
+  useHotkeyHome();
 
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -32,36 +35,26 @@ export function ContactPage() {
     <div className="contact-page-container">
       <title>Contact Information</title>
 
-      <HomeIcon />
+      <GridFabMenu />
 
-      {contactInfo.map((contact) => {
+      {contactInfo.map((contact, index) => {
         return (
-          <ContactLink
+          <motion.div
             key={contact.id}
-            icon={contact.icon}
-            label={contact.label}
-            link={contact.link}
-            hotkey={contact.hotkey}
-            external={contact.external}
-          />
+            initial={{ opacity: 0, y: 15 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: index * 0.08, duration: 0.4 }}
+          >
+            <ContactLink
+              icon={contact.icon}
+              label={contact.label}
+              link={contact.link}
+              hotkey={contact.hotkey}
+              external={contact.external}
+            />
+          </motion.div>
         )
       })}
-
-      <div className="gif-container gif-container-bottom-right">
-        <img 
-          src="mob-psycho-jojo-face.webp"  
-          alt=""
-          className="gif"
-        />
-      </div>
-
-      <div className="gif-container gif-container-bottom-left">
-        <img 
-          src="cat-poke.webp"  
-          alt=""
-          className="gif"
-        />
-      </div>
     </div>
   )
 }

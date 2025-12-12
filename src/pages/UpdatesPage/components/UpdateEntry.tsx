@@ -1,34 +1,43 @@
+import { motion } from 'framer-motion';
 import "./UpdateEntry.css";
 
+
 interface UpdateEntryProps {
+  index: number;
   author: string;
   version: string;
   timestamp: string;
   description: string[];
 }
 
-export function UpdateEntry({ author, version, timestamp, description }: UpdateEntryProps) {
+export function UpdateEntry({ index, author, version, timestamp, description }: UpdateEntryProps) {
   return (
-    <div className="update-entry-container">
-      <div className="version-container">
-        Version: {version}
-      </div>
+    <motion.div
+      initial={{ opacity: 0, y: 15 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ delay: index * 0.08, duration: 0.4 }}
+    >
+      <div className="update-entry-container">
+        <div className="update-version-container">
+          Version: {version}
+        </div>
 
-      <ul className="description-container">
-        {description.map((bulletpoint, i) => (
-          <li
-            key={i}
-            className="description-text"
-          >
-            {bulletpoint}
-          </li>
-        ))}
-      </ul>
+        <ul className="update-description-container">
+          {description.map((bulletpoint, i) => (
+            <li
+              key={i}
+              className="update-description-text"
+            >
+              {bulletpoint}
+            </li>
+          ))}
+        </ul>
 
-      <div className="author-container">
-        <div className="date">{timestamp}</div>
-        <span className="author-text">Author: {author}</span>
+        <div className="update-author-container">
+          <div className="update-date">{timestamp}</div>
+          <span className="update-author-text">Author: {author}</span>
+        </div>
       </div>
-    </div>
+    </ motion.div>
   )
 }

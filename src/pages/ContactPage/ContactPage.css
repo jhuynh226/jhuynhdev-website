@@ -1,43 +1,8 @@
-html,
-body {
-  height: 100%;
-  margin: 0;
-  padding: 0;
-  background: black;
-  color: white;
-
+.contact-page-container {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-}
-
-.contact-page-container {
-  min-width: 600px;
-}
-
-.gif-container {
-  position: fixed;
-  bottom: 25px;
-  right: 25px;
-  z-index: 1000;
-}
-
-.gif-container-bottom-right {
-  bottom: 25px;
-  right: 25px;
-}
-
-.gif-container-top-right {
-  top: 25px;
-  right: 25px;
-}
-
-.gif-container-bottom-left {
-  bottom: 25px;
-  left: 25px;
-}
-
-.gif {
-  width: 30px;
-  height: 30px;
+  min-height: 100vh;
+  min-width: 100vw;
 }

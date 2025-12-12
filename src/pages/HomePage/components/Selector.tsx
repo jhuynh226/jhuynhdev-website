@@ -1,4 +1,5 @@
 import { NavLink } from "react-router";
+import { motion, easeOut } from "framer-motion";
 import "./Selector.css";
 
 interface SelectorProps {
@@ -10,15 +11,22 @@ interface SelectorProps {
 
 export function Selector({ label, hotkey, icon, route }: SelectorProps) {
   return (
-    <NavLink to={route} className="selector-container">
-      <div className="selector-item">
-        <div className="selector-icon">
-          <span className="icon">{icon}</span>
-        </div>
-        <div className="selector-name">{label}</div>
-      </div>
+    <div>
+      <motion.div
+        whileHover={{ scale: 1.05 }}
+        transition={{ type: "tween", duration: 0.15, ease: easeOut }}
+      >
+        <NavLink to={route} className="home-selector-container">
+          <div className="home-selector-item">
+            <div className="home-selector-icon">
+              <span className="homepage-icon">{icon}</span>
+            </div>
+            <div className="home-selector-name">{label}</div>
+          </div>
 
-      <div className="selector-key">{hotkey}</div>
-    </NavLink>
+          <div className="home-selector-key">{hotkey}</div>
+        </NavLink>
+      </motion.div>
+    </div>
   );
 }

@@ -7,9 +7,9 @@ interface ScoreProps {
 
 export function Scores({ scenario, rank }: ScoreProps) {
   return (
-    <div className="score-container">
-      <div className="scenario">{scenario}</div>
-      <div className="scenario-rank">Rank: {rank}</div>
+    <div className="aim-score-container">
+      <div className="aim-scenario">{scenario}</div>
+      <div className="aim-scenario-rank">Rank: {rank}</div>
     </div>
   )
 }

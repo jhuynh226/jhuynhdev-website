@@ -1,0 +1,53 @@
+.portfolio-project-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.portfolio-project-image {
+  width: 600px;
+  height: 350px;
+  border: 0.5px solid rgb(50, 50, 50);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-project-title {
+  letter-spacing: 1.4px;
+  margin-bottom: 16px;
+}
+
+.portfolio-project-image:hover {
+  transform: scale(1.02);
+}
+
+.portfolio-project-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.portfolio-project-wrapper {
+  display: flex;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.portfolio-project-tool {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.portfolio-project-tool-icon {
+  width: 10px;
+  color: rgb(235, 235, 235);
+}
+
+.portfolio-project-tool-name {
+  color: rgb(180, 180, 180);
+  flex-grow: 1;
+}

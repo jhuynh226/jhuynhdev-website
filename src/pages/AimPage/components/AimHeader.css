@@ -1,50 +1,53 @@
-.header-container {
-  margin: 20px 0;
+.aim-header-container {
+  margin: 24px 0;
   display: flex;
-  gap: 20px;
-  width: 100;
-  border: 1px solid rgb(120, 120, 120);
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  border: 0.5px solid rgb(120, 120, 120);
   border-radius: 2px;
-  padding: 20px;
+  padding: 24px;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.header-container:hover {
+.aim-header-container:hover {
   transform: scale(1.02);
-  box-shadow: 0px 0px 16px rgb(200, 200, 200);
+  box-shadow: 0px 4px 20px rgba(80, 80, 80);
 }
 
-.profile-picture {
-  height: 100px;
-  width: 100px;
+.aim-profile-picture {
+  height: 96px;
+  width: 96px;
 }
 
-.header-right-container {
+.aim-header-right-container {
   display: flex;
   flex-direction: column;
-  height: 100px;
+  justify-content: space-between;
+  height: 96px;
 }
 
-.shweggy-container {
+.aim-name-container {
   font-size: 6px;
   line-height: 1;
-  overflow: hidden;
   white-space: pre;
 }
 
-.flags-container {
+.aim-flags-container {
   display: flex;
   align-items: center;
-  margin-top: 5px;
-  gap: 10px;
+  margin-top: 4px;
+  gap: 8px;
 }
 
-.flag {
-  height: 25px;
+.aim-flag {
+  height: 24px;
 }
 
-.cm-container {
-  margin-top: auto;
+.aim-cm-container {
+  display: flex;
+  align-items: end;
   font-size: 14px;
   color: rgb(180, 180, 180);
+  flex-grow: 1;
 }

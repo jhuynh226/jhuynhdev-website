@@ -1,0 +1,68 @@
+/* Floating Button */
+.fab {
+  position: fixed;
+  bottom: 5px;
+  right: 5px;
+  width: 55px;
+  height: 55px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+/* 3×3 grid icon */
+.grid-icon {
+  display: grid;
+  grid-template-columns: repeat(3, 4px);
+  grid-template-rows: repeat(3, 4px);
+  gap: 4px;
+}
+
+.grid-icon span {
+  width: 6px;
+  height: 6px;
+  background: rgb(210, 210, 210);
+  display: block;
+  border-radius: 1px;
+}
+
+/* Menu panel */
+.menu-panel {
+  position: fixed;
+  bottom: 90px;
+  right: 24px;
+  background: rgb(10, 10, 10);
+  color: rgb(255, 255, 255);
+  border-radius: 12px;
+  padding: 14px 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  z-index: 1002;
+}
+
+.menu-panel nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-panel nav a {
+  font-size: 14px;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  transition: opacity 0.2s ease;
+}
+
+.menu-panel nav a:hover {
+  opacity: 0.6;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: black;
+  z-index: 1000;
+}

@@ -1,0 +1,47 @@
+.portfolio-aboutme-tech-container {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 36px;
+}
+
+.portfolio-aboutme-container {
+  width: 600px; 
+}
+
+.portfolio-aboutme-paragraph-one {
+  margin-bottom: 12px;
+}
+
+.portfolio-tech-container {
+  flex-grow: 1;
+}
+
+.portfolio-aboutme-paragraph {
+  margin-top: 16px;
+  line-height: 1.5;
+  font-size: 15px;
+  color: rgb(235, 235, 235);
+}
+
+.portfolio-tech-list {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 140px;
+  font-size: 15px;
+}
+
+.portfolio-tech-section {
+  display: flex;
+  gap: 10px;
+}
+
+.portfolio-tech-label {
+  color: rgb(235, 235, 235);
+  line-height: 1.5;
+}
+
+.portfolio-tech-items {
+  color: rgb(235, 235, 235);
+  line-height: 1.5;
+}

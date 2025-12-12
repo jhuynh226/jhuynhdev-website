@@ -1,43 +1,42 @@
 .update-entry-container {
-  margin: 20px 0 0 0;
+  margin: 24px 0;
   border-bottom: 1px solid rgb(100, 100, 100);
 }
 
-.version-container {
+.update-version-container {
   font-weight: bold;
   font-size: 24px;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
   display: flex;
   justify-content: space-between;
   letter-spacing: 2px;
 }
 
-.date {
-  font-weight: 300;
+.update-date {
   display: flex;
   align-items: center;
   color: rgb(200, 200, 200);
 }
 
-.description-container {
+.update-description-container {
   font-size: 14px;
   color: rgb(220, 220, 220);
   list-style-type: square;
-  padding-left: 1.5rem;
-  margin-bottom: 10px;
+  padding: 12px;
+  margin-bottom: 0;
 }
 
-.description-container li {
-  margin-bottom: 0.5rem;
+.update-description-container li {
+  margin-bottom: 8px;
 }
 
-.author-container {
+.update-author-container {
   font-size: 12px;
   color: rgb(200, 200, 200);
   display: flex;
   width: 100%;
   justify-content: space-between;
-  align-items: end;
-  margin-top: 25px;
+  align-items: center;
+  margin-top: 12px;
   margin-bottom: 8px;
 }

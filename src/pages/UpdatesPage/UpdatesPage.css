@@ -1,34 +1,18 @@
-html.updates-page,
-body.updates-page {
+html.block-page,
+body.block-page {
   display: block;
   overflow: auto;
-  
   scrollbar-width: none;
   -ms-overflow-style: none;
 }
 
-html.updates-page::-webkit-scrollbar,
-body.updates-page::-webkit-scrollbar {
+html.block-page::-webkit-scrollbar,
+body.block-page::-webkit-scrollbar {
   display: none;
 }
 
-html,
-body {
-  height: 100%;
-  background: black;
-  color: white;
-  font-family: "JetBrains Mono", monospace;
-  margin: 0;
-  padding: 0;
-}
-
 .update-entries-container {
-  width: 600px;
-  min-width: 600px;
-  padding-top: 10px;
+  width: 850px;
+  min-width: 850px;
   margin: 0 auto;
-}
-
-.bottom-spacer {
-  height: 40px;
 }

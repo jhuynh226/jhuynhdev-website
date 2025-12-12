@@ -40,12 +40,12 @@ export const contactInfo: ContactInfo[] = [
     hotkey: "r",
     external: false
   },
-  {
+ /*  {
     id: "youtube",
     icon: "",
     label: "YouTube",
     link: "https://www.youtube.com/@jhuynh226",
     hotkey: "y",
     external: true
-  }
+   */
 ]

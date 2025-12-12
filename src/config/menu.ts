@@ -30,18 +30,18 @@ export const menuItems: MenuItem[] = [
     },
     {
       id: "/aim",
-      label: "Aim",
+      label: "Aim / Kovaaks",
       hotkey: "a",
       icon: "",
       route: "/aim"
     },
-    {
-      id: "/rice",
-      label: "OS Ricing",
-      hotkey: "o",
-      icon: "󰟪",
-      route: "/rice"
-    },
+    // {
+    //   id: "/rice",
+    //   label: "OS Ricing",
+    //   hotkey: "o",
+    //   icon: "󰟪",
+    //   route: "/rice"
+    // },
     {
       id: "/updates",
       label: "Update History",

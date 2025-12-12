@@ -1,33 +1,33 @@
-.icon {
+.homepage-icon {
   font-family: "JetBrains Mono Nerd Font", monospace;
   font-size: 16px;
 }
 
-.selector-container {
+.home-selector-container {
   display: flex;
   width: 100%;
   justify-content: space-between;
   align-items: center;
-  padding: 12px 60px;
+  padding: 12px 64px;
   cursor: pointer;
   color: white;
   text-decoration: none;
 }
 
-.selector-container:hover {
+.home-selector-container:hover {
   background-color: rgb(20, 20, 20);
 }
 
-.selector-item {
+.home-selector-item {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 16px;
 }
 
-.selector-name {
-  color: rgb(207, 207, 207);
+.home-selector-name {
+  color: rgb(210, 210, 210);
 }
 
-.selector-key {
-  color: rgb(136, 136, 136);
+.home-selector-key {
+  color: rgb(140, 140, 140);
 }

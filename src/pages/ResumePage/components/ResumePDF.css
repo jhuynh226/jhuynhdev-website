@@ -1,0 +1,22 @@
+.resume-page {
+  width: 65vw;
+  max-width: 1400px;
+  height: 95vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.resume-iframe.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.resume-iframe {
+  width: 100%;
+  min-height: 100%;
+  border: none;
+  opacity: 1;
+  transition: opacity 0.3s ease-in-out;
+}

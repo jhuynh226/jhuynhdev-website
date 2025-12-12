@@ -1,18 +1,18 @@
-.score-container {
+.aim-score-container {
   display: flex;
   width: 100%;
   align-items: center;
   justify-content: space-between;
   font-size: 12px;
-  margin: 6px 0 0 0;
+  margin: 8px 0 0 0;
 }
 
-.scenario {
-  font-size: 13px;
+.aim-scenario {
+  font-size: 14px;
   color: rgb(200, 200, 200);
 }
 
-.scenario-rank {
-  font-size: 13px;
+.aim-scenario-rank {
+  font-size: 14px;
   color: rgb(170, 170, 170);
 }

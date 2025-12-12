@@ -1,0 +1,33 @@
+.stat-motion-div {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-total-container {
+  display: flex;
+  width: 67%;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+}
+
+.stat-here-container {
+  margin: 32px 0;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.stat-here-container:hover {
+  transform: scale(1.05);
+}
+
+.stat-label {
+  letter-spacing: 1.5px;
+  color: rgb(220, 220, 220);
+}
+
+.stat {
+  color: rgb(210, 210, 210);
+}

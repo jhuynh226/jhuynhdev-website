@@ -1,0 +1,65 @@
+/* Repo Card */
+.portfolio-repo-card {
+  background: var(--card-bg, rgb(0, 0, 0));
+  border: 0.5px solid rgb(80, 80, 80);
+  border-radius: 1px;
+  padding: 16px;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Repo Header */
+.portfolio-repo-header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.portfolio-repo-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--primary-color, #ffffff);
+}
+
+.portfolio-repo-pfp {
+  height: 24px;
+  width: 24px;
+  border-radius: 10px;
+}
+
+/* Description */
+.portfolio-repo-description {
+  font-size: 12px;
+  color: var(--text-secondary, rgb(200, 200, 200));
+  margin: 0;
+  flex-grow: 1;
+  line-height: 1.5;
+}
+
+/* Languages */
+.portfolio-repo-languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.portfolio-language-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border: 1px solid;
+}
+
+.portfolio-language-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}

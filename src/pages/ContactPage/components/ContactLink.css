@@ -1,16 +1,16 @@
-.icon {
+.contact-icon {
   font-family: "JetBrains Mono Nerd Font", monospace;
   font-size: 16px;
 }
 
 .contact-link-container {
-  width: 100%;  
+  width: 600px;  
   color: white;
   text-decoration: none;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 10px 15px;
+  padding: 16px 32px;
 }
 
 .contact-link-container:hover {
@@ -20,14 +20,14 @@
 .contact-item {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 16px;
 }
 
 .contact-label {
-  color: rgb(207, 207, 207);
+  color: rgb(210, 210, 210);
 }
 
 .contact-key {
-  color: rgb(136, 136, 136);
+  color: rgb(140, 140, 140);
 }
 
